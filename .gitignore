@@ -1,0 +1,6 @@
+oauth_creds.json
+google_accounts.json
+installation_id
+*.key
+*_ed25519
+.env
