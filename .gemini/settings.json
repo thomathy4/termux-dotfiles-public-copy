@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "base44": {
+      "httpUrl": "https://app.base44.com/mcp"
+    },
+    "base44Docs": {
+      "httpUrl": "https://docs.base44.com/mcp"
+    }
+  },
+  "security": {
+    "auth": {
+      "selectedType": "gemini-api-key"
+    }
+  }
+}
